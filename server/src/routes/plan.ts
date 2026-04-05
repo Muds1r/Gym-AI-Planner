@@ -88,8 +88,6 @@ planRouter.get("/current", async (req: Request, res: Response) => {
       version: plan.version,
       createdAt: plan.created_at,
     });
-  } catch (error) {
-    console.error("Error fetching plan:", error);
-    res.status(500).json({ error: "Failed to fetch plan" });
+  } 
   }
 });
