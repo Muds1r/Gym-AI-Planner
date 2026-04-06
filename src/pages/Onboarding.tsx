@@ -28,14 +28,14 @@ const daysOptions = [
   { value: "3", label: "3 days per week" },
   { value: "4", label: "4 days per week" },
   { value: "5", label: "5 days per week" },
-  { value: "6", label: "6 days per week" },
+
 ];
 
 const sessionOptions = [
   { value: "30", label: "30 minutes" },
   { value: "45", label: "45 minutes" },
   { value: "60", label: "60 minutes" },
-  { value: "90", label: "90 minutes" },
+
 ];
 
 const equipmentOptions = [
@@ -48,7 +48,7 @@ const splitOptions = [
   { value: "full_body", label: "Full Body" },
   { value: "upper_lower", label: "Upper/Lower Split" },
   { value: "ppl", label: "Push/Pull/Legs" },
-  { value: "custom", label: "Let AI Decide" },
+
 ];
 
 export default function Onboarding() {
